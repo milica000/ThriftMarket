@@ -1,0 +1,58 @@
+[
+    {
+        "id" : 1,
+        "name" : "Majica Pamuk",
+        "kategorija" : "Majice",
+        "opis" : "100% pamucna majica za svaku priliku, preuzmi danas",
+        "cena" : 1300,
+        "img" : "img/tshirt.jpg"
+    },
+    {
+        "id" : 2,
+        "name" : "Pantalone za jesen",
+        "kategorija" : "Pantalone",
+        "opis" : "Poslovne/svecane pantalone koje ostavljaju utisak",
+        "cena" : 1900,
+        "img" : "img/pans.jpg"
+    },
+    {
+        "id" : 3,
+        "name" : "Haljina Monako",
+        "kategorija" : "Haljine",
+        "opis" : "Gala luksuzna haljina koja ostavlja bez reci.",
+        "cena" : 2500,
+        "img" : "img/monaco.jpg"
+    },
+    {
+        "id" : 4,
+        "name" : "IT stikle",
+        "kategorija" : "Obuca",
+        "opis" : "Najpopularniji svetski model otvorenih sandala za svaku priliku.",
+        "cena" : 5000,
+        "img" : "img/heels.jpg"
+    },
+    {
+        "id" : 5,
+        "name" : "Majica na bretele",
+        "kategorija" : "Majice",
+        "opis" : "100% pamucna majica za svaku priliku, preuzmi danas",
+        "cena" : 900,
+        "img" : "img/top.jpg"
+    },
+    {
+        "id" : 6,
+        "name" : "Štikle za svaku priliku",
+        "kategorija" : "Obuca",
+        "opis" : "Najudobnije svakodnevne štikle, poruči odmah i nađi pravu ljubav.",
+        "cena" : 6700,
+        "img" : "img/heels2.jpg"
+    },
+    {
+        "id" : 7,
+        "name" : "Haljina Monte Carlo",
+        "kategorija" : "Haljine",
+        "opis" : "Ekluszivna haljina, veoma redak komad. Poruči odmah i budi unikatna.",
+        "cena" : 8900,
+        "img" : "img/montecarlo.jpg"
+    }
+]

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Thrift Market | Unikatna Second-Hand Garderoba Online Srbija</title>
+    <meta name="description" content="Thrift Market je online prodavnica pažljivo birane second-hand i vintage garderobe u Srbiji. Pronađite unikatne majice, pantalone, haljine i obuću po pristupačnim cenama.">
+    <meta name="keywords" content="thrift market, thrift shop srbija, second hand online, polovna garderoba, vintage odeca, majice, pantalone, haljine, obuca, odrziva moda">
+    <meta name="author" content="Milica Bogdanovic">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/jpeg" href="img/logo.png"><title>Trift Market | Početna</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header id="header" class="sticky-top shadow">
+        <nav class="navbar navbar-expand-lg navbar-dark py-2">
+            <div class="container">
+                <a class="navbar-brand logo-box d-flex align-items-center gap-2" href="#hero"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#nav-collapse" aria-controls="nav-collapse"
+                        aria-expanded="false" aria-label="Meni">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="nav-collapse">
+                    <ul id="list-menu" class="navbar-nav gap-lg-3"></ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero" class="text-center text-white py-5"></section>
+
+    <section id="products-section" class="container py-5">
+        <h2 class="text-center mb-4">Naša ponuda</h2>
+        <div id="filter-controls" class="d-flex justify-content-center flex-wrap gap-2 mb-4"></div>
+        <div id="products" class="row g-4"></div>
+    </section>
+
+    <section id="form-section" class="container pb-5">
+        <h2 class="text-center mb-4">Poruči proizvod</h2>
+        <div id="form-container" class="card shadow-sm p-4 mx-auto">
+            <form id="order-form" novalidate></form>
+            <div id="form-output" class="mt-3"></div>
+        </div>
+    </section>
+
+    <footer id="footer" class="text-center text-white py-4"></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
