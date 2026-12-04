@@ -69,11 +69,73 @@ function formatPrice(cena) {
     return cena.toLocaleString("sr-RS") + " RSD";
 }
 function renderHero() {
+    const slides = [
+        {
+            img: "img/hero3.jpg",
+            naslov: "Nova kolekcija je stigla",
+            opis: "Pronađi svoj unikatni stil među pažljivo biranim second-hand komadima po pristupačnim cenama.",
+            dugmeTekst: "Pogledaj ponudu",
+            dugmeLink: "#products-section"
+        },
+        {
+            img: "img/hero2.jpg",
+            naslov: "Održiva moda sa karakterom",
+            opis: "Svaki komad garderobe je jedinstven. Osveži svoj garderober i podrži sporu modu.",
+            dugmeTekst: "Istraži artikle",
+            dugmeLink: "#products-section"
+        },
+        {
+            img: "img/hero1.jpg",
+            naslov: "Brza dostava na tvoju adresu",
+            opis: "Izaberi omiljeni artikal u nekoliko klikova i poruči online bez čekanja.",
+            dugmeTekst: "Poruči odmah",
+            dugmeLink: "#form-section"
+        }
+    ];
+
+    let indicatorsHtml = "";
+    let slidesHtml = "";
+
+    for (let i = 0; i < slides.length; i++) {
+        let s = slides[i];
+        let activeClass = i === 0 ? "active" : "";
+
+        indicatorsHtml += `
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="${i}" 
+                    class="${activeClass}" aria-label="Slajd ${i + 1}"></button>
+        `;
+
+        slidesHtml += `
+            <div class="carousel-item ${activeClass}">
+                <div class="hero-slide" style="background-image: linear-gradient(rgba(25, 53, 44, 0.68), rgba(25, 53, 44, 0.68)), url('${s.img}');">
+                    <div class="container hero-content">
+                        <h2 class="display-3 fw-bold mb-3">${s.naslov}</h2>
+                        <p class="lead fs-4 mb-4">${s.opis}</p>
+                        <a href="${s.dugmeLink}" class="btn btn-primary btn-lg px-4 py-3 fw-semibold shadow">
+                            ${s.dugmeTekst}
+                        </a>
+                    </div>
+                </div>
+            </div>
+        `;
+    }
+
     document.querySelector("#hero").innerHTML = `
-        <div class="container py-4">
-            <h2 class="display-5 fw-bold mb-3">Nova kolekcija je stigla</h2>
-            <p class="lead mb-4">Pronađi svoj stil među odabranim komadima po povoljnim cenama. Poruči online i dostavljamo na tvoju adresu.</p>
-            <a href="#products-section" class="btn btn-primary btn-lg">Pogledaj ponudu</a>
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-indicators">
+                ${indicatorsHtml}
+            </div>
+            <div class="carousel-inner">
+                ${slidesHtml}
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Prethodni</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Sledeći</span>
+            </button>
         </div>
     `;
 }
@@ -157,6 +219,7 @@ function renderProducts(list) {
     }
 }
 
+// ===================== 4. DROPDOWN (createDropdown) =====================
 function createDropdown(list) {
     let optionsHtml = `<option value="0">-- Izaberi proizvod --</option>`;
 
