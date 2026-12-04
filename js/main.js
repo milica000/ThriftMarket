@@ -3,27 +3,27 @@ let products = [];
 
 window.onload = function () {
     renderNavigation();
-    renderHero();
     renderFooter();
 
-    fetch(JSON_PATH)
-        .then(response => response.json())
-        .then(data => {
-            products = data;
-            renderFilters(products);
-            renderProducts(products);
-            renderForm(products);
-        })
-        .catch(err => {
-            document.querySelector("#products").innerHTML =
-                `<p class="text-danger text-center">Greška pri učitavanju proizvoda (${err.message}).</p>`;
-        });
+    if (document.querySelector("#hero")) {
+        renderHero();
+    }
+
+    if (document.querySelector("#products")) {
+        fetch(JSON_PATH)
+            .then(response => response.json())
+            .then(data => {
+                products = data;
+                renderFilters(products);
+                renderProducts(products);
+                renderForm(products);
+            })
+            .catch(err => {
+                document.querySelector("#products").innerHTML =
+                    `<p class="text-danger text-center">Greška pri učitavanju proizvoda (${err.message}).</p>`;
+            });
+    }
 };
-
-function formatPrice(cena) {
-    return cena.toLocaleString("sr-RS") + " RSD";
-}
-
 
 function renderNavigation(targetSelector = "#list-menu", isFooter = false) {
     if (!isFooter) {
@@ -34,9 +34,10 @@ function renderNavigation(targetSelector = "#list-menu", isFooter = false) {
     }
 
     const links = [
-        { text: "Početna", href: "#hero" },
-        { text: "Proizvodi", href: "#products-section" },
-        { text: "Poruči", href: "#form-section" },
+        { text: "Početna", href: "index.html#hero" },
+        { text: "Proizvodi", href: "index.html#products-section" },
+        { text: "Poruči", href: "index.html#form-section" },
+        { text: "O autoru", href: "autor.html" },
         { text: "Dokumentacija (PDF)", href: "dokumentacija.pdf", download: true },
         { text: "Preuzmi projekat (ZIP)", href: "dokumentacija.zip", download: true }
     ];
@@ -64,6 +65,9 @@ function renderNavigation(targetSelector = "#list-menu", isFooter = false) {
     document.querySelector(targetSelector).innerHTML = html;
 }
 
+function formatPrice(cena) {
+    return cena.toLocaleString("sr-RS") + " RSD";
+}
 function renderHero() {
     document.querySelector("#hero").innerHTML = `
         <div class="container py-4">
