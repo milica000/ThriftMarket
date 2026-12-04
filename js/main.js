@@ -45,13 +45,12 @@ function renderNavigation(targetSelector = "#list-menu", isFooter = false) {
     for (let i = 0; i < links.length; i++) {
         let link = links[i];
 
-        
         if (!isFooter && link.download) {
             continue;
         }
 
         let targetAttr = link.target ? ` target="${link.target}" rel="noopener noreferrer"` : "";
-        let downloadAttr = link.download ? ` download="dokumentacija.zip"` : "";
+        let downloadAttr = link.download ? ` download="${link.href}"` : "";
 
         html += `
             <li class="nav-item">
