@@ -54,5 +54,29 @@
         "opis" : "Ekluszivna haljina, veoma redak komad. Poruči odmah i budi unikatna.",
         "cena" : 8900,
         "img" : "img/montecarlo.jpg"
+    },
+    {
+        "id" : 8,
+        "name" : "Basic haljina za svaku priliku",
+        "kategorija" : "Haljine",
+        "opis" : "Haljina za svaku priliku, svaki komad odece je redak deo kolekcije",
+        "cena" : 1900,
+        "img" : "img/basicDress.jpg"
+    },
+    {
+        "id" : 7,
+        "name" : "RARE Manolo Blahnik",
+        "kategorija" : "Obuca",
+        "opis" : "Veoma retke štikle koje će zauvek biti u modi",
+        "cena" : 10900,
+        "img" : "img/manolo.jpg"
+    },
+    {
+        "id" : 7,
+        "name" : "Pantalone Basic",
+        "kategorija" : "Pantalone",
+        "opis" : "Pantalone za svaku priliku",
+        "cena" : 900,
+        "img" : "img/pants2.jpg"
     }
 ]
