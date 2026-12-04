@@ -51,7 +51,7 @@ function renderNavigation(targetSelector = "#list-menu", isFooter = false) {
         }
 
         let targetAttr = link.target ? ` target="${link.target}" rel="noopener noreferrer"` : "";
-        let downloadAttr = link.download ? ` download="Dokumentacija_Trift_Market.pdf"` : "";
+        let downloadAttr = link.download ? ` download="dokumentacija.zip"` : "";
 
         html += `
             <li class="nav-item">
@@ -154,7 +154,6 @@ function renderProducts(list) {
     }
 }
 
-// ===================== 4. DROPDOWN (createDropdown) =====================
 function createDropdown(list) {
     let optionsHtml = `<option value="0">-- Izaberi proizvod --</option>`;
 
@@ -171,7 +170,6 @@ function createDropdown(list) {
     `;
 }
 
-// ===================== 5. FORMA I VALIDACIJA (renderForm) =====================
 function renderForm(list) {
     let html = `
         <div class="form-group mb-3">
@@ -284,7 +282,6 @@ function submitForm() {
     document.querySelector("#order-form").reset();
     updateTotal();
 }
-// ===================== 6. FOOTER =====================
 function renderFooter() {
     document.querySelector("#footer").innerHTML = `
         <div class="container">
@@ -294,6 +291,5 @@ function renderFooter() {
         </div>
     `;
 
-    // Pozivamo renderNavigation za futer meni (uključuje i PDF dokumentaciju)
     renderNavigation("#footer-menu", true);
 }
