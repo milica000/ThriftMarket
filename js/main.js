@@ -38,7 +38,7 @@ function renderNavigation(targetSelector = "#list-menu", isFooter = false) {
         { text: "Proizvodi", href: "#products-section" },
         { text: "Poruči", href: "#form-section" },
         { text: "Dokumentacija (PDF)", href: "dokumentacija.pdf", download: true },
-        { text: "ZIP", href: "dokumentacija.zip", download: true }
+        { text: "Preuzmi projekat (ZIP)", href: "dokumentacija.zip", download: true }
     ];
 
     let html = "";
