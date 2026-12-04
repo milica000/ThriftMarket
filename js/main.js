@@ -28,7 +28,7 @@ window.onload = function () {
 function renderNavigation(targetSelector = "#list-menu", isFooter = false) {
     if (!isFooter) {
         document.querySelector(".logo-box").innerHTML = `
-            <img src="img/logo.png" alt="Thrift Market logo" width="40" height="40" onerror="this.style.display='none'">
+            <img src="img/logo.jpg" alt="Thrift Market logo" width="40" height="40" onerror="this.style.display='none'">
             <h1 class="h4 mb-0">Thrift Market</h1>
         `;
     }
