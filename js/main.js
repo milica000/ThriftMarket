@@ -358,4 +358,5 @@ function renderFooter() {
     `;
 
     renderNavigation("#footer-menu", true);
+    renderNavigation("#footer-menu", true);
 }
